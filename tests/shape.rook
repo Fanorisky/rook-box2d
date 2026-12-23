@@ -1,0 +1,7 @@
+// runtime: invalid shape dimensions
+import lib as api
+fn main() {
+    let scene = api.world(0.0, -9.8)
+    let b = api.body(scene, 0.0, 2.0, true)
+    api.circle(b, -1.0, 1.0, 0.0)
+}

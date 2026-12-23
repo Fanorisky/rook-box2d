@@ -1,0 +1,83 @@
+{
+  "name": "box2d",
+  "type": "library",
+  "version": "1.0.0",
+  "entry": "src/lib.rook",
+  "rook": ">=2.0.0",
+  "description": "Box2D worlds, bodies and collision shapes for Rook",
+  "license": "MIT",
+  "repository": "https://github.com/Fanorisky/rook-box2d",
+  "dependencies": {},
+  "native": [
+    {
+      "id": "box2d",
+      "abi": "1.0",
+      "root": "native",
+      "targets": [
+        "x86_64-linux-gnu",
+        "x86_64-windows-cygwin",
+        "aarch64-apple-darwin",
+        "aarch64-android-bionic28",
+        "armv7-android-bionic28",
+        "x86_64-android-bionic28",
+        "wasm32-web-emscripten"
+      ],
+      "linkage": [
+        "dynamic",
+        "static"
+      ],
+      "sources": [
+        "physics.cpp",
+        "vendor/box2d/src/aabb.c",
+        "vendor/box2d/src/arena_allocator.c",
+        "vendor/box2d/src/array.c",
+        "vendor/box2d/src/bitset.c",
+        "vendor/box2d/src/body.c",
+        "vendor/box2d/src/broad_phase.c",
+        "vendor/box2d/src/constraint_graph.c",
+        "vendor/box2d/src/contact.c",
+        "vendor/box2d/src/contact_solver.c",
+        "vendor/box2d/src/core.c",
+        "vendor/box2d/src/distance.c",
+        "vendor/box2d/src/distance_joint.c",
+        "vendor/box2d/src/dynamic_tree.c",
+        "vendor/box2d/src/geometry.c",
+        "vendor/box2d/src/hull.c",
+        "vendor/box2d/src/id_pool.c",
+        "vendor/box2d/src/island.c",
+        "vendor/box2d/src/joint.c",
+        "vendor/box2d/src/manifold.c",
+        "vendor/box2d/src/math_functions.c",
+        "vendor/box2d/src/motor_joint.c",
+        "vendor/box2d/src/mouse_joint.c",
+        "vendor/box2d/src/mover.c",
+        "vendor/box2d/src/prismatic_joint.c",
+        "vendor/box2d/src/revolute_joint.c",
+        "vendor/box2d/src/sensor.c",
+        "vendor/box2d/src/shape.c",
+        "vendor/box2d/src/solver.c",
+        "vendor/box2d/src/solver_set.c",
+        "vendor/box2d/src/table.c",
+        "vendor/box2d/src/timer.c",
+        "vendor/box2d/src/types.c",
+        "vendor/box2d/src/weld_joint.c",
+        "vendor/box2d/src/wheel_joint.c",
+        "vendor/box2d/src/world.c"
+      ],
+      "includes": [
+        "vendor/box2d/include",
+        "vendor/box2d/src"
+      ],
+      "defines": [
+        "BOX2D_DISABLE_SIMD"
+      ],
+      "vendor": {
+        "box2d": {
+          "version": "3.1.1",
+          "path": "vendor/box2d",
+          "integrity": "sha256:2fd5805d65ae4a485241434c4d222b392b39aa79484541a08929e59439462eb2"
+        }
+      }
+    }
+  ]
+}

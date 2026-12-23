@@ -1,0 +1,6 @@
+// runtime: invalid timestep
+import lib as api
+fn main() {
+    let scene = api.world(0.0, -9.8)
+    api.step(scene, 0.0, 4)
+}

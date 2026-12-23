@@ -1,0 +1,6 @@
+// compile: Body
+import lib as api
+fn main() {
+    let scene = api.world(0.0, -9.8)
+    api.destroyBody(scene)
+}

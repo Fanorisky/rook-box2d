@@ -1,0 +1,15 @@
+namespace box2d
+
+extern plugin "box2d" {
+    fn world(gravityX: Float, gravityY: Float) -> Handle<box2d.World>
+    fn body(world: Handle<box2d.World>, x: Float, y: Float, movable: Bool) -> Handle<box2d.Body>
+    fn box(body: Handle<box2d.Body>, halfWidth: Float, halfHeight: Float, density: Float, bounce: Float)
+    fn circle(body: Handle<box2d.Body>, radius: Float, density: Float, bounce: Float)
+    fn setVelocity(body: Handle<box2d.Body>, vx: Float, vy: Float)
+    fn step(world: Handle<box2d.World>, seconds: Float, substeps: Int)
+    fn x(body: Handle<box2d.Body>) -> Float
+    fn y(body: Handle<box2d.Body>) -> Float
+    fn angle(body: Handle<box2d.Body>) -> Float
+    fn destroyBody(body: Handle<box2d.Body>)
+    fn close(world: Handle<box2d.World>)
+}
